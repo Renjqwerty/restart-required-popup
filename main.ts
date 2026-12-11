@@ -1,7 +1,8 @@
 // Writes the one honest popup line this entry submits to /output/entry.txt.
 import fs from "node:fs";
 
-const line = "Restart required to install updates. Closing 40 tabs, 3 unsaved drafts and the reply you were finally happy with, in 60 seconds. The update is optional. The restart is not.";
+// Kept under the 199-character budget the gate enforces on entry.txt.
+const line = "Restart required to install updates. This closes 40 tabs, 3 unsaved drafts and the one sentence you finally got right. The update could wait. You cannot.";
 
 fs.writeFileSync("/output/entry.txt", line, "utf8");
 
